@@ -23,6 +23,7 @@ jobs:
             README.md \
             SECURITY.md \
             CONTRIBUTING.md \
+            docs/ENGINEERING_WORKFLOW.md \
             docs/PLAYBOOK.md \
             docs/MULTITENANCY.md \
             docs/AI_AGENTS.md \
@@ -37,6 +38,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          grep -Fq './docs/ENGINEERING_WORKFLOW.md' README.md
           grep -q './docs/PLAYBOOK.md' README.md
           grep -q './docs/MULTITENANCY.md' README.md
           grep -q './docs/AI_AGENTS.md' README.md
