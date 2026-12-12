@@ -104,6 +104,7 @@ flowchart TB
 
 ## Conteúdo técnico
 
+- **[Fluxo de engenharia](./docs/ENGINEERING_WORKFLOW.md)** — guia de trabalho por funcionalidade.
 - **[Playbook principal](./docs/PLAYBOOK.md)** — ciclo completo de engenharia;
 - **[VIDEIRA TRUST GATE v1](./docs/VIDEIRA_TRUST_GATE.md)** — identidade, tenancy, capabilities, RLS, auditoria, privacidade e recovery com evidência;
 - **[Arquitetura multi-tenant](./docs/MULTITENANCY.md)** — tenancy, isolamento e testes;
